@@ -1,0 +1,97 @@
+{
+ "id": "spotify:track:word-sync",
+ "query": {
+  "artist": "The Made Up Band",
+  "title": "Paper Lanterns",
+  "album": "Nowhere",
+  "dur": 182437
+ },
+ "responses": {
+  "/api/get?album_name=Nowhere&artist_name=The Made Up Band&duration=182&track_name=Paper Lanterns": {
+   "status": 200,
+   "json": {
+    "duration": 182,
+    "hasWordSync": true,
+    "lyricsfile": "version: '1.0'\nmetadata:\n  title: Paper Lanterns\n  artist: The Made Up Band\n  duration_ms: 182000\nlines:\n- text: \"Paper lanterns on the water \"\n  start_ms: 1200\n  end_ms: 4100\n  words:\n  - text: \"Paper \"\n    start_ms: 1200\n  - text: \"lan\"\n    start_ms: 1650\n  - text: \"terns \"\n    start_ms: 1900\n  - text: \"on the \"\n    start_ms: 2300\n  - text: \"water \"\n    start_ms: 2900\n- text: 'Don''t let the  candle go'\n  start_ms: 4400\n  end_ms: 4000\n  words:\n  - text: 'Don''t '\n    start_ms: 4400\n  - text: \"let \"\n    start_ms: 4800\n  - text: \"the \"\n    start_ms: 5000\n  - text: \"candle \"\n    start_ms: 5300\n  - text: \"go\"\n    start_ms: 5900\n- text: \"Caf\\u00E9 lights \\U0001F319 and \\uD83C\\uDF19\\u00A0sky\\tblue\"\n  start_ms: 7000\n  end_ms: 9800\n  words:\n  - text: \"Caf\\u00E9 \"\n    start_ms: 7000\n  - text: \"lights \"\n    start_ms: 7600\n- text: Plain words here with no times\n  start_ms: 10500\n- text: \"\\uFEFFHum\\uFEFFming (ooh) [x2]\"\n  start_ms: 14000\n  end_ms: 17000\n  words:\n  - text: \"Humming \"\n    start_ms: 14000\n  - text: \"(ooh) \"\n    start_ms: 15000\n  - text: \"[x2]\"\n    start_ms: 16000\n- text: \"\"\n  start_ms: 18000\nplain: |-\n  Paper lanterns on the water",
+    "syncedLyrics": "[00:01.00]x",
+    "plainLyrics": "x",
+    "instrumental": false
+   }
+  }
+ },
+ "expected": {
+  "t": "lyr",
+  "id": "spotify:track:word-sync",
+  "state": "synced",
+  "words": true,
+  "lines": [
+   {
+    "ms": 1200,
+    "end": 4100,
+    "text": "Paper lanterns on the water",
+    "w": [
+     1200,
+     1650,
+     2300,
+     2300,
+     2900
+    ]
+   },
+   {
+    "ms": 4400,
+    "end": 6800,
+    "text": "Don't let the candle go",
+    "w": [
+     4400,
+     4800,
+     5000,
+     5300,
+     5900
+    ]
+   },
+   {
+    "ms": 7000,
+    "end": 9800,
+    "text": "Café lights 🌙 and 🌙 sky blue",
+    "w": [
+     7000,
+     7697,
+     8098,
+     8498,
+     8899,
+     9299,
+     9700
+    ]
+   },
+   {
+    "ms": 10500,
+    "end": 13800,
+    "text": "Plain words here with no times",
+    "w": [
+     10500,
+     10914,
+     11329,
+     12050,
+     12464,
+     12879
+    ]
+   },
+   {
+    "ms": 14000,
+    "end": 17000,
+    "text": "Humming (ooh) [x2]",
+    "w": [
+     14000,
+     15000,
+     16000
+    ]
+   },
+   {
+    "ms": 18000,
+    "end": 182437,
+    "text": "",
+    "w": []
+   }
+  ]
+ }
+}

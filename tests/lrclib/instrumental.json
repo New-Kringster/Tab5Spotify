@@ -1,0 +1,31 @@
+{
+ "id": "spotify:track:instrumental",
+ "query": {
+  "artist": "Quiet Ensemble",
+  "title": "Interlude [Live]",
+  "album": "Live",
+  "dur": 30000
+ },
+ "responses": {
+  "/api/get?album_name=Live&artist_name=Quiet Ensemble&duration=30&track_name=Interlude [Live]": {
+   "status": 200,
+   "json": {
+    "duration": 30,
+    "instrumental": true,
+    "syncedLyrics": null,
+    "plainLyrics": null
+   }
+  },
+  "/api/search?artist_name=Quiet Ensemble&track_name=Interlude": {
+   "status": 200,
+   "json": []
+  }
+ },
+ "expected": {
+  "t": "lyr",
+  "id": "spotify:track:instrumental",
+  "state": "instrumental",
+  "words": false,
+  "lines": []
+ }
+}

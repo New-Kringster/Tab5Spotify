@@ -1,0 +1,39 @@
+{
+ "id": "spotify:track:none",
+ "query": {
+  "artist": "Nobody",
+  "title": "Nothing Here",
+  "album": "Empty",
+  "dur": 120000
+ },
+ "responses": {
+  "/api/get?album_name=Empty&artist_name=Nobody&duration=120&track_name=Nothing Here": {
+   "status": 404,
+   "json": null
+  },
+  "/api/get?artist_name=Nobody&duration=120&track_name=Nothing Here": {
+   "status": 404,
+   "json": null
+  },
+  "/api/search?artist_name=Nobody&track_name=Nothing Here": {
+   "status": 200,
+   "json": [
+    {
+     "duration": 200,
+     "syncedLyrics": "[00:01.20]First light over the harbour\n[00:04.5]Gulls are   counting\tboats\n\n[00:07:33] Colon frac line\n[00:10.12345]Long fraction\n[00:12][01:30.00]This chorus comes twice\n[00:15.00]\n[00:16.00]바다 위의 등불\n[00:19.00]灯りが揺れる (ゆらゆら)\n[00:22.00]Brackets [and] \"quotes\" \\ backslash\n[xx:yy]not a stamp\n[00:25.00]Last line before the bridge\r\n[01:33.50]After the repeat"
+    },
+    null,
+    {
+     "duration": 140
+    }
+   ]
+  }
+ },
+ "expected": {
+  "t": "lyr",
+  "id": "spotify:track:none",
+  "state": "none",
+  "words": false,
+  "lines": []
+ }
+}

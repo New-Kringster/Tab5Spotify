@@ -1,0 +1,20 @@
+{
+ "id": "spotify:track:offline",
+ "query": {
+  "artist": "Anyone",
+  "title": "Anything",
+  "album": "Any",
+  "dur": 100000
+ },
+ "responses": {
+  "/api/get?album_name=Any&artist_name=Anyone&duration=100&track_name=Anything": null,
+  "/api/get?artist_name=Anyone&duration=100&track_name=Anything": null
+ },
+ "expected": {
+  "t": "lyr",
+  "id": "spotify:track:offline",
+  "state": "error",
+  "words": false,
+  "lines": []
+ }
+}

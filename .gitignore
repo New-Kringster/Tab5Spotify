@@ -1,0 +1,11 @@
+.pio/
+.env
+tools/local.env
+lib/ui/src/fonts.c
+lib/ui/src/icons.c
+out/
+logs/
+blog/raw/
+__pycache__/
+include/secrets.h
+include/dummy_cover.h

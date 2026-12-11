@@ -1,0 +1,72 @@
+{
+ "id": "spotify:track:plain",
+ "query": {
+  "artist": "Poet",
+  "title": "Unsynced (feat. Nobody)",
+  "album": "Words",
+  "dur": 60000
+ },
+ "responses": {
+  "/api/get?album_name=Words&artist_name=Poet&duration=60&track_name=Unsynced (feat. Nobody)": {
+   "status": 200,
+   "json": {
+    "duration": 60,
+    "syncedLyrics": null,
+    "plainLyrics": "First line of a poem\n\n  Second   line\nThird line"
+   }
+  },
+  "/api/search?artist_name=Poet&track_name=Unsynced": {
+   "status": 200,
+   "json": [
+    {
+     "duration": 200,
+     "syncedLyrics": "[00:01.20]First light over the harbour\n[00:04.5]Gulls are   counting\tboats\n\n[00:07:33] Colon frac line\n[00:10.12345]Long fraction\n[00:12][01:30.00]This chorus comes twice\n[00:15.00]\n[00:16.00]바다 위의 등불\n[00:19.00]灯りが揺れる (ゆらゆら)\n[00:22.00]Brackets [and] \"quotes\" \\ backslash\n[xx:yy]not a stamp\n[00:25.00]Last line before the bridge\r\n[01:33.50]After the repeat"
+    }
+   ]
+  }
+ },
+ "expected": {
+  "t": "lyr",
+  "id": "spotify:track:plain",
+  "state": "plain",
+  "words": false,
+  "lines": [
+   {
+    "ms": 0,
+    "end": 0,
+    "text": "First line of a poem",
+    "w": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "ms": 0,
+    "end": 0,
+    "text": "",
+    "w": []
+   },
+   {
+    "ms": 0,
+    "end": 0,
+    "text": "Second line",
+    "w": [
+     0,
+     0
+    ]
+   },
+   {
+    "ms": 0,
+    "end": 0,
+    "text": "Third line",
+    "w": [
+     0,
+     0
+    ]
+   }
+  ]
+ }
+}

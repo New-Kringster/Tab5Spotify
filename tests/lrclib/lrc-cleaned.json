@@ -1,0 +1,160 @@
+{
+ "id": "spotify:track:lrc-cleaned",
+ "query": {
+  "artist": "Harbour Lights, Someone Else",
+  "title": "First Light - Remastered 2011",
+  "album": "Tides",
+  "dur": 99600
+ },
+ "responses": {
+  "/api/get?album_name=Tides&artist_name=Harbour Lights&duration=100&track_name=First Light - Remastered 2011": {
+   "status": 404,
+   "json": null
+  },
+  "/api/get?artist_name=Harbour Lights&duration=100&track_name=First Light": {
+   "status": 200,
+   "json": {
+    "duration": 100,
+    "hasWordSync": false,
+    "lyricsfile": null,
+    "syncedLyrics": "[00:01.20]First light over the harbour\n[00:04.5]Gulls are   counting\tboats\n\n[00:07:33] Colon frac line\n[00:10.12345]Long fraction\n[00:12][01:30.00]This chorus comes twice\n[00:15.00]\n[00:16.00]바다 위의 등불\n[00:19.00]灯りが揺れる (ゆらゆら)\n[00:22.00]Brackets [and] \"quotes\" \\ backslash\n[xx:yy]not a stamp\n[00:25.00]Last line before the bridge\r\n[01:33.50]After the repeat",
+    "plainLyrics": "x"
+   }
+  },
+  "/api/search?artist_name=Harbour Lights&track_name=First Light": {
+   "status": 200,
+   "json": []
+  }
+ },
+ "expected": {
+  "t": "lyr",
+  "id": "spotify:track:lrc-cleaned",
+  "state": "synced",
+  "words": false,
+  "lines": [
+   {
+    "ms": 1200,
+    "end": 4300,
+    "text": "First light over the harbour",
+    "w": [
+     1200,
+     1647,
+     2095,
+     2874,
+     3321
+    ]
+   },
+   {
+    "ms": 4500,
+    "end": 7130,
+    "text": "Gulls are counting boats",
+    "w": [
+     4500,
+     4952,
+     5738,
+     6525
+    ]
+   },
+   {
+    "ms": 7330,
+    "end": 9923,
+    "text": "Colon frac line",
+    "w": [
+     7330,
+     8279,
+     8825
+    ]
+   },
+   {
+    "ms": 10123,
+    "end": 11812,
+    "text": "Long fraction",
+    "w": [
+     10123,
+     10722
+    ]
+   },
+   {
+    "ms": 12000,
+    "end": 14800,
+    "text": "This chorus comes twice",
+    "w": [
+     12000,
+     12422,
+     13156,
+     13891
+    ]
+   },
+   {
+    "ms": 15000,
+    "end": 16000,
+    "text": "",
+    "w": []
+   },
+   {
+    "ms": 16000,
+    "end": 18800,
+    "text": "바다 위의 등불",
+    "w": [
+     16000,
+     16650,
+     17300
+    ]
+   },
+   {
+    "ms": 19000,
+    "end": 21800,
+    "text": "灯りが揺れる (ゆらゆら)",
+    "w": [
+     19000,
+     19700
+    ]
+   },
+   {
+    "ms": 22000,
+    "end": 24800,
+    "text": "Brackets [and] \"quotes\" \\ backslash",
+    "w": [
+     22000,
+     22705,
+     23110,
+     23815,
+     23920
+    ]
+   },
+   {
+    "ms": 25000,
+    "end": 35102,
+    "text": "Last line before the bridge",
+    "w": [
+     25000,
+     25659,
+     26807,
+     28443,
+     29102
+    ]
+   },
+   {
+    "ms": 90000,
+    "end": 93300,
+    "text": "This chorus comes twice",
+    "w": [
+     90000,
+     90498,
+     91365,
+     92233
+    ]
+   },
+   {
+    "ms": 93500,
+    "end": 99400,
+    "text": "After the repeat",
+    "w": [
+     93500,
+     94685,
+     95365
+    ]
+   }
+  ]
+ }
+}

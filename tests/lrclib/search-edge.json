@@ -1,0 +1,80 @@
+{
+ "id": "spotify:track:search-edge",
+ "query": {
+  "artist": "Edge Case",
+  "title": "Eight Seconds",
+  "album": "X",
+  "dur": 50000
+ },
+ "responses": {
+  "/api/get?album_name=X&artist_name=Edge Case&duration=50&track_name=Eight Seconds": {
+   "status": 404,
+   "json": null
+  },
+  "/api/get?artist_name=Edge Case&duration=50&track_name=Eight Seconds": {
+   "status": 404,
+   "json": null
+  },
+  "/api/search?artist_name=Edge Case&track_name=Eight Seconds": {
+   "status": 200,
+   "json": [
+    {
+     "duration": 58,
+     "syncedLyrics": "[00:01.20]First light over the harbour\n[00:04.5]Gulls are   counting\tboats\n\n[00:07:33] Colon frac line\n[00:10.12345]Long fraction\n[00:12][01:30.00]This chorus comes twice\n[00:15.00]\n[00:16.00]바다 위의 등불\n[00:19.00]灯りが揺れる (ゆらゆら)\n[00:22.00]Brackets [and] \"quotes\" \\ backslash\n[xx:yy]not a stamp\n[00:25.00]Last line before the bridge\r\n[01:33.50]After the repeat"
+    },
+    {
+     "duration": 42,
+     "syncedLyrics": "[00:01.20]First light over the harbour\n[00:04.5]Gulls are   counting\tboats\n\n[00:07:33] Colon frac line\n[00:10.12345]Long fraction\n[00:12][01:30.00]This chorus comes twice\n[00:15.00]\n[00:16.00]바다 위의 등불\n[00:19.00]灯りが揺れる (ゆらゆら)\n[00:22.00]Brackets [and] \"quotes\" \\ backslash\n[xx:yy]not a stamp\n[00:25.00]Last line before the bridge\r\n[01:33.50]After the repeat"
+    },
+    {
+     "duration": 57.5,
+     "plainLyrics": "First line of a poem\n\n  Second   line\nThird line"
+    }
+   ]
+  }
+ },
+ "expected": {
+  "t": "lyr",
+  "id": "spotify:track:search-edge",
+  "state": "plain",
+  "words": false,
+  "lines": [
+   {
+    "ms": 0,
+    "end": 0,
+    "text": "First line of a poem",
+    "w": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "ms": 0,
+    "end": 0,
+    "text": "",
+    "w": []
+   },
+   {
+    "ms": 0,
+    "end": 0,
+    "text": "Second line",
+    "w": [
+     0,
+     0
+    ]
+   },
+   {
+    "ms": 0,
+    "end": 0,
+    "text": "Third line",
+    "w": [
+     0,
+     0
+    ]
+   }
+  ]
+ }
+}

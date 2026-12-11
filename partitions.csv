@@ -1,0 +1,7 @@
+# One 12 MB app (the embedded fonts alone are about 6 MB). nvs and otadata where default_16MB.csv
+# has them, so tools/ship.sh's boot_app0 at 0xe000 still fits.
+# Name,   Type, SubType,  Offset,   Size
+nvs,      data, nvs,      0x9000,   0x5000,
+otadata,  data, ota,      0xe000,   0x2000,
+app0,     app,  ota_0,    0x10000,  0xC00000,
+coredump, data, coredump, 0xC10000, 0x10000,
